@@ -1,1 +1,0 @@
-Por favor leer el README.md para mayores detalles.
