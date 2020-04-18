@@ -1,1 +1,2 @@
-Welcome to the opentrace-cloud-functions wiki!
+# Diagramas de secuencia de las funciones
+
